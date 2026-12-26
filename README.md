@@ -1,27 +1,41 @@
-# 💫 About Me:
-### Software Engineer · Full-Stack Developer<br><br>I build web applications, backend systems, and tools<br>that solve real problems.<br><br>Currently exploring:<br>`Distributed Systems` · `Linux` · `Cybersecurity` · `IoT`<br><br>
+# Hi, I'm Adeesha Bandara
 
+I'm a full-stack developer working mainly in TypeScript. I build web apps, the APIs and databases behind them, and tools for Linux desktops.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/adeesha-bandara-28a1622bb) 
+**Open to work** · [LinkedIn](https://linkedin.com/in/adeesha-bandara-28a1622bb)
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=fixn-tech&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=fixn-tech&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=fixn-tech&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Projects
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=fixn-tech&theme=neon&no-frame=false&no-bg=true&margin-w=4)
+### [Qube](https://github.com/fixn222/Qube)
+A PostgreSQL workspace with a visual schema explorer, a SQL editor, REST endpoints generated from your tables, and live database changes. Each project gets its own isolated schema, and there is a JavaScript SDK.
+`Next.js` `NestJS` `PostgreSQL` `Drizzle` `Socket.IO` `Docker`
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### [Qube Map](https://github.com/fixn222/qube-map)
+Reads a TypeScript or JavaScript codebase and draws how its files, functions and API routes connect. It also writes a short `agents.md` summary for AI coding tools.
+`TypeScript Compiler API` `React` `React Flow` `Ollama`
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=fixn-tech&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### [Nodots](https://github.com/fixn222/Nodots)
+A complete Sway desktop for Linux. I built it when my graphics card broke, so it can run without a GPU.
+`Python` `Sway` `Wayland`
 
----
-[![](https://komarev.com/ghpvc/?username=fixn-tech&icon=0&color=0)](https://visitcount.itsvg.in)
+### [Hyprland Animation Studio](https://github.com/fixn222/Hyprland-Animation-Studio)
+A visual editor for Hyprland window animations: drag the curves, preview the result, then apply it.
+`JavaScript` `Node.js` `Canvas`
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## UI/UX
+
+### Ironframe · [live site](https://ironframe-vert.vercel.app)
+A one-page site for an architecture company. As you scroll, a blueprint becomes a building, opens up, and leads you through four rooms that draw themselves.
+`Next.js` `GSAP` `Motion` `Tailwind CSS` `Playwright`
+
+### Plane & Simple Travel · [live site](https://plane-and-simple-travel.vercel.app)
+A landing page for a travel agency. A plane follows your scroll down the page, and each scene sketches itself as you reach it.
+`Next.js` `GSAP` `Tailwind CSS` `TypeScript`
+
+## What I work with
+
+- **Languages:** TypeScript, JavaScript, SQL, Python, Java
+- **Frontend:** React, Next.js, Tailwind CSS, GSAP
+- **Backend:** Node.js, NestJS, Express, Socket.IO
+- **Data:** PostgreSQL, MongoDB, Drizzle, Mongoose
+- **Tools:** Git, Docker, Linux, Vercel
